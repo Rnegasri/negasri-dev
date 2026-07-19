@@ -1,20 +1,82 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🌐 Nega Sri R - Developer Portfolio
 
-# Run and deploy your AI Studio app
+A responsive personal portfolio website showcasing my skills, projects, certifications, internships, and achievements as an aspiring Software Engineer.
 
-This contains everything you need to run your app locally.
+🚀 Live Website: https://negasri-dev.vercel.app
 
-View your app in AI Studio: https://ai.studio/apps/038c130d-8f15-4215-bb4b-14ab56930e80
+---
 
-## Run Locally
+## 👩‍💻 About
 
-**Prerequisites:**  Node.js
+This portfolio represents my journey as an AI & Data Science student with interests in:
+
+- Full Stack Development
+- Backend Development
+- Data Analytics
+- Artificial Intelligence
+- Problem Solving
+
+It highlights my technical skills, projects, certifications, and experiences.
+
+---
+
+## 🛠️ Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+
+**Tools:**
+- Git & GitHub
+- VS Code
+- Vercel
+
+---
+
+## ✨ Features
+
+- Responsive portfolio design
+- About & Education sections
+- Skills showcase
+- Project gallery
+- Certifications section
+- Achievements section
+- Resume integration
+- Contact links
+
+---
+
+## 📂 Project Structure
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+negasri-dev/
+│
+├── assets/
+├── certificates/
+├── index.html
+├── style.css
+└── README.md
+
+
+---
+
+## 🚀 Run Locally
+
+```bash
+git clone https://github.com/Rnegasri/negasri-dev.git
+
+cd negasri-dev
+
+Open index.html in your browser or use VS Code Live Server.
+
+🌍 Deployment
+
+Deployed using Vercel with continuous deployment from GitHub.
+
+📬 Connect
+
+GitHub: https://github.com/Rnegasri
+
+LinkedIn: https://www.linkedin.com/in/negasri-radhakrishnan/
+
+Portfolio: https://negasri-dev.vercel.app
